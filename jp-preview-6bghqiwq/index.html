@@ -1,0 +1,730 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="googlebot" content="noindex, nofollow, noarchive">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Rev. Dr. Jeehei Park · New Testament</title>
+<meta name="description" content="The Rev. Jeehei Park, PhD — Associate Professor of New Testament, Seminary of the Southwest. Paul, cosmopolitanism, race/ethnicity in the Roman world, material culture.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;1,400&amp;display=swap">
+<style>
+:root{
+  --paper:#faf7f0; --paper-2:#f3eee3; --card:#fffdf8;
+  --ink:#1d2430; --ink-2:#4a5260; --ink-3:#7a8190;
+  --rule:#e6dfd0; --rule-2:#d8cfbb;
+  --aegean:#1f6f9c; --aegean-2:#e4f0f7; --gold:#b48a3c; --gold-2:#f5ecd9; --ribbon:#b23a3a;
+  --sans:"Pretendard Variable",Pretendard,-apple-system,"Segoe UI",sans-serif;
+  --greek:"Noto Serif","Times New Roman",serif;
+  --r:10px; --w:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16.5px/1.75 var(--sans);-webkit-font-smoothing:antialiased;word-break:keep-all}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 24px}
+
+.gk{font-family:var(--greek)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--aegean);font-weight:600}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--aegean)}
+h1,h2,h3{font-family:var(--sans);letter-spacing:-.02em;margin:0}
+h2{font-size:clamp(28px,3.6vw,40px);font-weight:700;line-height:1.25;margin:12px 0 14px}
+h3{font-size:19px;font-weight:700;line-height:1.4}
+.lead{font-size:18px;color:var(--ink-2);max-width:760px}
+section{padding:96px 0;border-top:1px solid var(--rule)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font:600 15px var(--sans);text-decoration:none;border:1px solid var(--ink);cursor:pointer;background:transparent;color:var(--ink);transition:.2s}
+.btn.solid{background:var(--ink);color:#fff}
+.btn:hover{transform:translateY(-1px)}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--aegean-2);color:var(--aegean)}
+.tag.gold{background:var(--gold-2);color:#8a6620}
+.tag.draft{background:#fdecea;color:#a33}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:var(--r);padding:26px}
+.src{font-size:12.5px;color:var(--ink-3)}
+.src a{color:var(--ink-3)}
+
+/* ---------- header ---------- */
+header.top{position:sticky;top:0;z-index:50;background:rgba(250,247,240,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.mark{width:36px;height:36px;border-radius:50%;background:var(--aegean);color:#fff;display:grid;place-items:center;font:600 17px var(--greek)}
+.brand b{display:block;font-size:16px;line-height:1.2}
+.brand small{display:block;font-size:12px;color:var(--ink-3)}
+nav.main{display:flex;align-items:center;gap:22px;font-size:15px}
+nav.main a{text-decoration:none;color:var(--ink-2)}
+nav.main a:hover{color:var(--aegean)}
+.lang{display:flex;border:1px solid var(--rule-2);border-radius:999px;overflow:hidden}
+.lang button{border:0;background:transparent;font:600 12.5px var(--sans);padding:6px 11px;cursor:pointer;color:var(--ink-3)}
+.lang button.on{background:var(--ink);color:#fff}
+.burger{display:none;border:1px solid var(--rule-2);background:transparent;border-radius:8px;padding:7px 10px;font:600 14px var(--sans)}
+
+/* ---------- hero ---------- */
+.hero{padding:72px 0 84px;border-top:0;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-180px;top:-120px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,var(--aegean-2) 0%,rgba(228,240,247,0) 70%);z-index:-1}
+.hero .grid{display:grid;grid-template-columns:1.35fr .9fr;gap:56px;align-items:center}
+.idline{font-size:15px;font-weight:600;color:var(--ink-2);letter-spacing:.02em}
+.idline span{color:var(--gold);margin:0 8px}
+.hero h1{font-size:clamp(44px,6.2vw,76px);font-weight:800;line-height:1.05;margin:16px 0 8px}
+.hero .role{font-size:19px;color:var(--ink-2);margin-bottom:26px}
+.hero .verse{border-left:3px solid var(--gold);padding:6px 0 6px 18px;margin:0 0 30px}
+.hero .verse .gk{font-size:21px;color:var(--ink);font-style:italic}
+.hero .verse p{margin:4px 0 0;color:var(--ink-2);font-size:15.5px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.portrait{position:relative}
+.portrait .ph{border-radius:200px 200px 16px 16px;overflow:hidden;border:1px solid var(--rule-2);background:var(--paper-2);aspect-ratio:4/5}
+.portrait .ph img{width:100%;height:100%;object-fit:cover}
+.portrait .badge{position:absolute;left:-22px;bottom:34px;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:12px 16px;box-shadow:0 18px 40px -26px rgba(29,36,48,.45);font-size:13.5px;line-height:1.45}
+.portrait .badge b{display:block;font-size:15px}
+.replay{position:absolute;right:0;top:-6px;font:500 12.5px var(--sans);color:var(--ink-3);background:none;border:0;cursor:pointer;text-decoration:underline}
+
+/* ---------- distinctives ---------- */
+.dist{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:36px}
+.dist .card{padding:22px}
+.dist .n{font:600 13px var(--greek);color:var(--gold)}
+.dist h3{font-size:17px;margin:8px 0 8px}
+.dist p{margin:0;font-size:14.5px;color:var(--ink-2);line-height:1.65}
+
+/* ---------- about ---------- */
+.about .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px}
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--rule-2)}
+.timeline li{position:relative;padding:0 0 22px 24px}
+.timeline li::before{content:"";position:absolute;left:-7px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:2px solid var(--aegean)}
+.timeline .y{font-size:13px;font-weight:700;color:var(--aegean)}
+.timeline .t{font-weight:600}
+.timeline .d{font-size:14.5px;color:var(--ink-2)}
+.honors{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+
+/* ---------- research ---------- */
+.rgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px}
+.rgrid .card h3{margin:12px 0 8px;font-size:18px}
+.rgrid .card p{margin:0;font-size:14.5px;color:var(--ink-2)}
+.rgrid .ic{font:600 26px var(--greek);color:var(--aegean)}
+
+/* ---------- book ---------- */
+.book-feature{display:grid;grid-template-columns:.75fr 1.25fr;gap:60px;align-items:center}
+.cover3d{perspective:1200px;display:flex;justify-content:center}
+.cover3d .c{width:260px;aspect-ratio:2/3;background:linear-gradient(160deg,#2b5f7f,#173c55);color:#f4ead3;border-radius:3px 8px 8px 3px;padding:30px 24px;display:flex;flex-direction:column;justify-content:space-between;transform:rotateY(-18deg);box-shadow:24px 26px 50px -24px rgba(23,60,85,.7),inset 6px 0 0 rgba(255,255,255,.12);transition:transform .5s}
+.cover3d .c:hover{transform:rotateY(-4deg)}
+.cover3d .c small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.75}
+.cover3d .c b{font-size:25px;line-height:1.2;font-weight:700}
+.cover3d .c i{font-style:normal;font-size:13.5px;line-height:1.45;opacity:.9}
+.cover3d .c .au{font-size:15px;font-weight:600;border-top:1px solid rgba(244,234,211,.4);padding-top:12px}
+.meta{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;font-size:14.5px;margin:20px 0 26px}
+.meta dt{color:var(--ink-3)}
+.meta dd{margin:0}
+.quote{font-size:21px;line-height:1.55;font-weight:600;margin:0 0 18px}
+.quote em{font-style:normal;color:var(--aegean)}
+
+/* ---------- start here ---------- */
+.paths{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+.paths .card{display:flex;flex-direction:column;gap:10px}
+.paths ul{margin:0;padding-left:18px;font-size:14.5px;color:var(--ink-2)}
+.paths li{margin:4px 0}
+
+/* ---------- activities ---------- */
+.acts{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:30px}
+.act{display:grid;grid-template-columns:86px 1fr;gap:16px}
+.act .yr{font:700 26px var(--sans);color:var(--aegean);line-height:1.1}
+.act .yr small{display:block;font-size:12px;font-weight:600;color:var(--ink-3);margin-top:4px}
+.act h3{font-size:17px;margin-bottom:6px}
+.act p{margin:0 0 8px;font-size:14.5px;color:var(--ink-2)}
+
+/* ---------- map ---------- */
+.mapbox{display:grid;grid-template-columns:1.4fr .8fr;gap:24px;margin-top:30px;align-items:stretch}
+.map{background:linear-gradient(180deg,#eef6fb,#f8fbfd);border:1px solid var(--rule);border-radius:var(--r);position:relative;overflow:hidden}
+.map svg{width:100%;height:auto;display:block}
+.map .pt{cursor:pointer}
+.map .pt circle.dot{fill:var(--card);stroke:var(--aegean);stroke-width:2.5;transition:.2s}
+.map .pt.on circle.dot,.map .pt:hover circle.dot{fill:var(--aegean)}
+.map .pt text{font:600 13px var(--sans);fill:var(--ink)}
+.map .pulse{fill:var(--aegean);opacity:.18}
+.place-info{display:flex;flex-direction:column;gap:10px}
+.place-info .ref{font-size:13px;color:var(--aegean);font-weight:600}
+.place-info p{margin:0;color:var(--ink-2);font-size:15px}
+
+/* ---------- preaching & writing ---------- */
+.vids{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.vid{text-decoration:none;display:block}
+.vid .th{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:16/9;background:#dfe7ec;border:1px solid var(--rule)}
+.vid .th img{width:100%;height:100%;object-fit:cover}
+.vid .th::after{content:"▶";position:absolute;inset:0;margin:auto;width:54px;height:54px;border-radius:50%;background:rgba(255,253,248,.92);display:grid;place-items:center;color:var(--ink);font-size:18px}
+.vid b{display:block;margin-top:10px;font-size:15px}
+.vid span{font-size:13px;color:var(--ink-3)}
+.writing{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+.wlist{list-style:none;margin:0;padding:0}
+.wlist li{border-bottom:1px solid var(--rule);padding:12px 0;display:flex;justify-content:space-between;gap:12px;font-size:15px}
+.wlist li a{text-decoration:none;font-weight:600}
+.wlist li a:hover{color:var(--aegean)}
+.wlist li span{color:var(--ink-3);font-size:13px;white-space:nowrap}
+
+/* ---------- voice ---------- */
+.voice{background:var(--ink);color:#f2efe8;border-top:0}
+.voice .eyebrow{color:#9fd0ec}.voice .eyebrow::before{background:#9fd0ec}
+.voice blockquote{margin:22px 0 18px;font-size:clamp(22px,2.8vw,32px);line-height:1.5;font-weight:600;max-width:900px}
+.voice .src,.voice .src a{color:#a9b0bc}
+.voice .two{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:40px}
+.voice .two p{color:#cfd4dc;margin:0}
+
+/* ---------- vision ---------- */
+.vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+.vgrid .card{display:flex;flex-direction:column;gap:10px}
+.vgrid .card p{margin:0;font-size:14.5px;color:var(--ink-2)}
+.vgrid .yr{font:700 13px var(--sans);color:var(--gold)}
+.questions{margin-top:34px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.questions .q{border-top:2px solid var(--aegean);padding-top:14px;font-size:15.5px}
+.questions .q p{margin:0 0 6px;font-weight:600}
+
+/* ---------- contact ---------- */
+.contact .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px}
+form.invite{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+form.invite label{display:flex;flex-direction:column;gap:6px;font-size:13.5px;font-weight:600;color:var(--ink-2)}
+form.invite .full{grid-column:1/-1}
+form.invite input,form.invite select,form.invite textarea{font:400 15px var(--sans);padding:11px 12px;border:1px solid var(--rule-2);border-radius:8px;background:var(--card);color:var(--ink)}
+form.invite textarea{min-height:110px;resize:vertical}
+footer{border-top:1px solid var(--rule);padding:46px 0 60px;font-size:13.5px;color:var(--ink-3)}
+footer ol{padding-left:18px;margin:10px 0 0;columns:2;column-gap:40px}
+footer li{margin:3px 0;break-inside:avoid}
+
+.rv{opacity:0;transform:translateY(16px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+
+/* ---------- BIBLE INTRO ---------- */
+.intro{position:fixed;inset:0;z-index:200;display:grid;place-items:center;overflow:hidden;cursor:pointer;
+  background:radial-gradient(ellipse at 50% 55%,#fdfbf6 0%,var(--paper) 55%,#ece5d6 100%);perspective:1500px;perspective-origin:50% 40%}
+html.intro-on body{overflow:hidden}
+.intro .scene{position:relative;transform-style:preserve-3d;opacity:0}
+.intro.play .scene{animation:scIn 4.2s cubic-bezier(.5,0,.2,1) forwards}
+.intro .book{--T:26px;position:relative;width:min(270px,40vw);aspect-ratio:5/7;transform-style:preserve-3d}
+.intro.play .book{animation:bookMove 4.2s cubic-bezier(.5,0,.2,1) forwards}
+.intro .back{position:absolute;inset:0;background:#173c55;border-radius:3px 10px 10px 3px;transform:translateZ(calc(var(--T)*-1));box-shadow:0 46px 70px -34px rgba(23,30,40,.65)}
+.intro .edge{position:absolute;background:repeating-linear-gradient(90deg,#e8c97a 0 2px,#c99a3e 2px 3px)}
+.intro .er{top:2px;right:calc(var(--T)/-2);width:var(--T);height:calc(100% - 4px);transform:translateZ(calc(var(--T)/-2)) rotateY(90deg)}
+.intro .eb{left:0;bottom:calc(var(--T)/-2);width:calc(100% - 2px);height:var(--T);background:repeating-linear-gradient(0deg,#e8c97a 0 2px,#c99a3e 2px 3px);transform:translateZ(calc(var(--T)/-2)) rotateX(90deg)}
+.intro .pg{position:absolute;inset:3px 4px 3px 0;background:#fbf8f0;border:1px solid #e7dcc3;transform:translateZ(1px);padding:9% 9% 8%;display:flex;flex-direction:column;font-family:var(--greek);color:#2a2a2a;overflow:hidden}
+.intro .pg .hd{display:flex;justify-content:space-between;font-size:9px;letter-spacing:.12em;color:#8a7a5a;border-bottom:1px solid #e3d6b8;padding-bottom:5px;margin-bottom:9px}
+.intro .pg .tx{font-size:clamp(8.5px,1.05vw,11px);line-height:1.62;text-align:justify;hyphens:auto}
+.intro .pg sup{color:var(--ribbon);font-size:.75em;font-family:var(--sans);font-weight:700;margin-right:2px}
+.intro .pg mark{background:linear-gradient(transparent 55%,rgba(180,138,60,.35) 55%);color:inherit;padding:0 1px}
+.intro.play .pg mark{animation:hl 1s ease 2.2s both}
+.intro .leaf{position:absolute;inset:3px 4px 3px 0;transform-origin:left center;transform:translateZ(2px);transform-style:preserve-3d}
+.intro .leaf .f,.intro .leaf .b{position:absolute;inset:0;background:#f8f3e7;border:1px solid #e3d6b8;backface-visibility:hidden}
+.intro .leaf .b{transform:rotateY(180deg);padding:9% 9% 8%;font-family:var(--greek);display:flex;flex-direction:column;justify-content:center;gap:10px;text-align:center;color:#2a2a2a}
+.intro .leaf .b small{font-size:9px;letter-spacing:.16em;color:#8a7a5a}
+.intro .leaf .b .ko{font-family:var(--sans)}
+.intro .leaf .b p{margin:0;font-size:clamp(9px,1.15vw,12.5px);line-height:1.6}
+.intro .leaf .b .lbl{font-family:var(--sans);font-size:9px;letter-spacing:.1em;color:#8a7a5a;text-transform:uppercase}
+.intro .cv{position:absolute;inset:0;transform-origin:left center;transform:translateZ(3px);transform-style:preserve-3d}
+.intro .cv .front,.intro .cv .inside{position:absolute;inset:0;border-radius:3px 10px 10px 3px;backface-visibility:hidden}
+.intro .cv .front{background:radial-gradient(circle at 30% 20%,#2f6f95 0%,#1d4a68 55%,#163a52 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:#e9cf8c;box-shadow:inset 9px 0 0 rgba(0,0,0,.18),inset 11px 0 0 rgba(255,255,255,.08)}
+.intro .cv .front::before{content:"";position:absolute;inset:12px 12px 12px 20px;border:1.5px solid rgba(233,207,140,.55);border-radius:2px 6px 6px 2px}
+.intro .cv .front .cross{width:26px;height:38px;position:relative}
+.intro .cv .front .cross::before,.intro .cv .front .cross::after{content:"";position:absolute;background:#e9cf8c}
+.intro .cv .front .cross::before{left:11px;top:0;width:4px;height:38px}
+.intro .cv .front .cross::after{left:0;top:10px;width:26px;height:4px}
+.intro .cv .front b{font:600 clamp(14px,2vw,21px)/1.3 var(--greek);letter-spacing:.14em;text-align:center}
+.intro .cv .front small{font:500 clamp(8px,1vw,10.5px) var(--sans);letter-spacing:.3em;opacity:.85}
+.intro .cv .inside{transform:rotateY(180deg);background:#efe6d2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#5b4a2a;text-align:center;padding:14%}
+.intro .cv .inside .plate{border:1px solid #c9b48a;padding:16px 12px;width:100%}
+.intro .cv .inside small{font:500 9px var(--sans);letter-spacing:.24em;text-transform:uppercase;color:#8a7a5a}
+.intro .cv .inside b{display:block;font:700 clamp(13px,1.7vw,18px)/1.3 var(--sans);margin:6px 0 4px;color:#2a2a2a}
+.intro .cv .inside span{font:400 clamp(8px,1vw,10.5px)/1.5 var(--sans)}
+.intro .ribbon{position:absolute;left:5px;top:-2px;width:10px;height:calc(100% + 30px);background:linear-gradient(90deg,#9c2d2d,#c24545,#9c2d2d);transform:translateZ(4px);clip-path:polygon(0 0,100% 0,100% 100%,50% 94%,0 100%);opacity:0}
+.intro.play .ribbon{animation:rib 4.2s ease forwards}
+.intro.play .cv{animation:openCv 1.15s cubic-bezier(.55,.05,.3,1) .5s forwards}
+.intro.play .l1{animation:leaf1 1.2s cubic-bezier(.55,.05,.3,1) .66s forwards}
+.intro.play .l2{animation:leaf2 1.25s cubic-bezier(.55,.05,.3,1) .8s forwards}
+.intro.play .l3{animation:leaf3 1.3s cubic-bezier(.55,.05,.3,1) .94s forwards}
+.intro .pop{position:absolute;left:50%;top:50%;width:0;height:0;transform-style:preserve-3d;transform:translateX(min(135px,20vw)) rotateX(-22deg)}
+.intro .pop span{position:absolute;left:0;top:0;white-space:nowrap;transform:translate(-50%,-50%) scale(.2);opacity:0;background:#fffdf8;border:1px solid #e3d6b8;border-radius:999px;padding:6px 14px;box-shadow:0 14px 28px -16px rgba(29,36,48,.5);font:600 clamp(12px,1.4vw,16px) var(--greek);color:var(--ink)}
+.intro .pop span i{font:500 11px var(--sans);font-style:normal;color:var(--aegean);margin-left:6px}
+.intro.play .pop span{animation:popOut 1s cubic-bezier(.2,.8,.25,1) forwards}
+.intro .cap{position:absolute;left:0;right:0;bottom:5%;text-align:center;opacity:0;font-size:15px;color:var(--ink-2)}
+.intro .cap b{display:block;font-size:clamp(22px,3vw,32px);color:var(--ink);letter-spacing:-.02em;margin-bottom:4px}
+.intro.play .cap{animation:capIn 1s ease 2.5s forwards}
+.intro .skip{position:absolute;right:24px;bottom:24px;min-height:36px;padding:0 14px;border:1px solid var(--rule-2);border-radius:999px;background:rgba(255,253,248,.7);font:500 13px var(--sans);color:var(--ink-2);cursor:pointer}
+.intro.out{opacity:0;transition:opacity .7s;pointer-events:none}
+@keyframes scIn{0%{opacity:0;transform:rotateX(34deg) rotateZ(-4deg) scale(.84)}12%{opacity:1;transform:rotateX(26deg) rotateZ(-3deg) scale(.9)}70%{opacity:1;transform:rotateX(18deg) rotateZ(-1deg) scale(1)}100%{opacity:1;transform:rotateX(9deg) rotateZ(0) scale(1.18)}}
+@keyframes bookMove{0%,28%{transform:translateX(0)}55%,100%{transform:translateX(50%)}}
+@keyframes openCv{to{transform:translateZ(3px) rotateY(-174deg)}}
+@keyframes leaf1{to{transform:translateZ(2px) rotateY(-168deg)}}
+@keyframes leaf2{to{transform:translateZ(2px) rotateY(-162deg)}}
+@keyframes leaf3{to{transform:translateZ(2px) rotateY(-156deg)}}
+@keyframes popOut{0%{opacity:0;transform:translate(-50%,-50%) translate3d(0,10px,0) scale(.2)}25%{opacity:1}100%{opacity:1;transform:translate(-50%,-50%) translate3d(calc(var(--x)*var(--s,1)),calc(var(--y)*var(--s,1)),40px) scale(1) rotate(var(--r))}}
+@keyframes hl{from{background-size:0 100%}to{background-size:100% 100%}}
+@keyframes rib{0%,30%{opacity:0}45%,100%{opacity:1}}
+@keyframes capIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.intro{display:none}.rv{opacity:1;transform:none}}
+
+/* ---------- responsive ---------- */
+@media (max-width:1080px){
+  .dist{grid-template-columns:repeat(3,1fr)}
+  .rgrid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:860px){
+  nav.main{position:fixed;top:68px;left:0;right:0;background:var(--paper);flex-direction:column;align-items:flex-start;padding:18px 24px;border-bottom:1px solid var(--rule);display:none}
+  nav.main.open{display:flex}
+  .burger{display:block}
+  .hero .grid,.about .grid,.book-feature,.mapbox,.contact .grid,.voice .two{grid-template-columns:1fr}
+  .portrait{max-width:340px}
+  .dist,.paths,.acts,.vids,.writing,.vgrid,.questions{grid-template-columns:1fr}
+  .rgrid{grid-template-columns:1fr}
+  section{padding:70px 0}
+  footer ol{columns:1}
+  .intro .book{width:min(150px,38vw);--T:16px}
+  form.invite{grid-template-columns:1fr}
+  .contact .grid>*,.mapbox>*,.book-feature>*{min-width:0}
+  form.invite input,form.invite select,form.invite textarea{width:100%;min-width:0}
+  .intro .pop{transform:translateX(21vw) rotateX(-22deg)}
+  .intro .pop span{--s:.36;font-size:12px;padding:4px 10px}
+  .intro .pop span:nth-child(3),.intro .pop span:nth-child(5){display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ BIBLE INTRO ============ -->
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="scene">
+    <div class="book">
+      <div class="back"></div>
+      <div class="edge er"></div><div class="edge eb"></div>
+      <!-- right-hand page: Philippians 3 in Greek -->
+      <div class="pg">
+        <div class="hd"><span>ΠΡΟΣ ΦΙΛΙΠΠΗΣΙΟΥΣ</span><span>3 · 1</span></div>
+        <div class="tx">
+          <sup>1:27</sup>Μόνον ἀξίως τοῦ εὐαγγελίου τοῦ Χριστοῦ <mark>πολιτεύεσθε</mark>, ἵνα εἴτε ἐλθὼν καὶ ἰδὼν ὑμᾶς εἴτε ἀπὼν ἀκούω τὰ περὶ ὑμῶν, ὅτι στήκετε ἐν ἑνὶ πνεύματι, μιᾷ ψυχῇ συναθλοῦντες τῇ πίστει τοῦ εὐαγγελίου·
+          <br><br>
+          <sup>3:20</sup>ἡμῶν γὰρ τὸ <mark>πολίτευμα</mark> ἐν οὐρανοῖς ὑπάρχει, ἐξ οὗ καὶ σωτῆρα ἀπεκδεχόμεθα κύριον Ἰησοῦν Χριστόν, <sup>21</sup>ὃς μετασχηματίσει τὸ σῶμα τῆς ταπεινώσεως ἡμῶν σύμμορφον τῷ σώματι τῆς δόξης αὐτοῦ κατὰ τὴν ἐνέργειαν τοῦ δύνασθαι αὐτὸν καὶ ὑποτάξαι αὐτῷ τὰ πάντα.
+          <br><br>
+          <sup>Gal 3:28</sup>οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς <mark>εἷς</mark> ἐστε ἐν Χριστῷ Ἰησοῦ.
+        </div>
+      </div>
+      <div class="leaf l1"><div class="f"></div><div class="b"></div></div>
+      <div class="leaf l2"><div class="f"></div><div class="b"></div></div>
+      <div class="leaf l3"><div class="f"></div>
+        <div class="b">
+          <small>PHILIPPIANS 3:20</small>
+          
+          
+          <p><i>But our citizenship is in heaven, and it is from there that we are expecting a Savior, the Lord Jesus Christ.</i></p>
+          <span class="lbl">Philippians 3:20 · NRSVue</span>
+        </div>
+      </div>
+      <div class="cv">
+        <div class="front"><div class="cross"></div><b>Η ΚΑΙΝΗ<br>ΔΙΑΘΗΚΗ</b><small>NEW TESTAMENT</small></div>
+        <div class="inside"><div class="plate"><small>Ex libris</small><b>Jeehei Park</b><span>New Testament<br>Seminary of the Southwest</span></div></div>
+      </div>
+      <div class="ribbon"></div>
+    </div>
+    <div class="pop">
+      <span style="--x:-480px;--y:-170px;--r:-6deg;animation-delay:2.05s">πολίτευμα<i>citizenship</i></span>
+      <span style="--x:-150px;--y:-270px;--r:4deg;animation-delay:2.18s">κοσμοπολίτης<i>cosmopolitan</i></span>
+      <span style="--x:330px;--y:-200px;--r:7deg;animation-delay:2.3s">ἐκκλησία<i>assembly</i></span>
+      <span style="--x:-500px;--y:110px;--r:-3deg;animation-delay:2.42s">γλῶσσα<i>tongue</i></span>
+      <span style="--x:340px;--y:90px;--r:5deg;animation-delay:2.54s">κύριος<i>lord</i></span>
+      <span style="--x:-120px;--y:215px;--r:-2deg;animation-delay:2.66s">ἐξουσία<i>right</i></span>
+    </div>
+  </div>
+  <div class="cap"><b>Citizens of heaven, one in our differences</b><span>The Rev. Dr. Jeehei Park · New Testament</span></div>
+  <button class="skip" type="button"><span>Skip</span></button>
+</div>
+
+<!-- ============ HEADER ============ -->
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="mark">π</span><span><b>Jeehei Park</b><small>New Testament · Seminary of the Southwest</small></span></a>
+    <nav class="main" id="nav">
+      <a href="#about"><span>About</span></a>
+      <a href="#research"><span>Research</span></a>
+      <a href="#book"><span>Book</span></a>
+      <a href="#activities"><span>Talks</span></a>
+      <a href="#preaching"><span>Preaching</span></a>
+      <a href="#vision"><span>Vision</span></a>
+      <a href="#contact"><span>Contact</span></a>
+      
+    </nav>
+    <button class="burger" id="burger" aria-label="menu">☰</button>
+  </div>
+</header>
+
+<main id="top">
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap grid">
+    <div class="rv">
+      <div class="idline"><span>Scholar</span><span>·</span><span>Teacher</span><span>·</span><span>Deacon</span><span>·</span><span>Bridge-builder</span></div>
+      <h1>Jeehei Park</h1>
+      
+      <div class="role">The Rev. Jeehei Park, PhD · Associate Professor of New Testament, Seminary of the Southwest, Austin, Texas</div>
+      <div class="verse">
+        <div class="gk">ἡμῶν γὰρ τὸ πολίτευμα ἐν οὐρανοῖς ὑπάρχει</div>
+        
+        <p>“Our citizenship is in heaven” (Phil 3:20). From Paul’s words, she studies how different people become one, <b>not by erasing difference but by embracing it</b>.</p>
+      </div>
+      <div class="ctas">
+        <a class="btn solid" href="#book"><span>Read the book</span> →</a>
+        <a class="btn" href="#contact"><span>Invite to speak</span></a>
+      </div>
+    </div>
+    <div class="portrait rv">
+      <button class="replay" id="replay" type="button"><span>↻ Open the Bible again</span></button>
+      <div class="ph"><img src="data:image/jpeg;base64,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b20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtbG5zOmRjPSJodHRwOi8vcHVybC5vcmcvZGMvZWxlbWVudHMvMS4xLyIgeG1sbnM6eG1wUmlnaHRzPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvcmlnaHRzLyIgeG1sbnM6cGx1cz0iaHR0cDovL25zLnVzZXBsdXMub3JnL2xkZi94bXAvMS4wLyIgeG1sbnM6SXB0YzR4bXBFeHQ9Imh0dHA6Ly9pcHRjLm9yZy9zdGQvSXB0YzR4bXBFeHQvMjAwOC0wMi0yOS8iIHhtbG5zOnhtcERNPSJodHRwOi8vbnMuYWRvYmUuY29tL3htcC8xLjAvRHluYW1pY01lZGlhLyIgeG1sbnM6Y3JzPSJodHRwOi8vbnMuYWRvYmUuY29tL2NhbWVyYS1yYXctc2V0dGluZ3MvMS4wLyIgeG1sbnM6SXB0YzR4bXBDb3JlPSJodHRwOi8vaXB0Yy5vcmcvc3RkL0lwdGM0eG1wQ29yZS8xLjAveG1sbnMvIiB4bXA6Q3JlYXRvclRvb2w9IkFkb2JlIFBob3Rvc2hvcCBMaWdodHJvb20gQ2xhc3NpYyAxMy41LjEgKE1hY2ludG9zaCkiIHhtcDpNb2RpZnlEYXRlPSIyMDI0LTA5LTIxVDE2OjIxOjA3LTA1OjAwIiB4bXA6Q3JlYXRlRGF0ZT0iMjAyNC0wOS0wOVQxMzozNTozNiIgeG1wOk1ldGFkYXRhRGF0ZT0iMjAyNC0wOS0yMVQxNjoyMTowNy0wNTowMCIgYXV4OkZ1amlSYXRpbmdBbHJlYWR5QXBwbGllZD0iVHJ1ZSIgYXV4OlNlcmlhbE51bWJlcj0iMTMwMDIyNTUiIGF1eDpMZW5zSW5mbz0iMTUwMDAvMTAwIDE1MDAwLzEwMCAwLzAgMC8wIiBhdXg6TGVucz0iMTUwUEVOVEFYIiBleGlmRVg6TGVuc01vZGVsPSIxNTBQRU5UQVgiIHBob3Rvc2hvcDpBdXRob3JzUG9zaXRpb249IkV4ZWN1dGl2ZSBBcnRpc3QiIHBob3Rvc2hvcDpDaXR5PSJBdXN0aW4sIFRleGFzIiBwaG90b3Nob3A6RGF0ZUNyZWF0ZWQ9IjIwMjQtMDktMDlUMTM6MzU6MzYtMDY6MDAiIHBob3Rvc2hvcDpDb2xvck1vZGU9IjMiIHBob3Rvc2hvcDpJQ0NQcm9maWxlPSJzUkdCIElFQzYxOTY2LTIuMSIgeG1wTU06RG9jdW1lbnRJRD0iYWRvYmU6ZG9jaWQ6cGhvdG9zaG9wOmYyMTYzMmE0LTkyMDUtYjk0MC04NTk0LTRhNjc0NDNmNTRhYyIgeG1wTU06UHJlc2VydmVkRmlsZU5hbWU9IkRTQ0Y5ODA0LkpQRyIgeG1wTU06T3JpZ2luYWxEb2N1bWVudElEPSI0NkZBQjBENTgzQTE1NTJCRTVBN0IxOERDNTRCNjlBNiIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDpkZjkxODA3NS0yNGFmLTQwYjgtYjhlZi02NDBlODZhMDVlMGEiIGRjOmZvcm1hdD0iaW1hZ2UvanBlZyIgeG1wUmlnaHRzOk1hcmtlZD0iVHJ1ZSIgcGx1czpWZXJzaW9uPSIxLjIuMCIgSXB0YzR4bXBFeHQ6RGlnaXRhbFNvdXJjZVR5cGU9Im5pbCIgeG1wRE06cGljaz0iMCIgY3JzOlJhd0ZpbGVOYW1lPSJzZWltbmFyeVNXLTIwMjQtOTgwNC5KUEciIGNyczpWZXJzaW9uPSIxNi41IiBjcnM6UHJvY2Vzc1ZlcnNpb249IjE1LjQiIGNyczpXaGl0ZUJhbGFuY2U9IkFzIFNob3QiIGNyczpJbmNyZW1lbnRhbFRlbXBlcmF0dXJlPSIwIiBjcnM6SW5jcmVtZW50YWxUaW50PSIwIiBjcnM6RXhwb3N1cmUyMDEyPSIwLjAwIiBjcnM6Q29udHJhc3QyMDEyPSIwIiBjcnM6SGlnaGxpZ2h0czIwMTI9Ii0yOSIgY3JzOlNoYWRvd3MyMDEyPSIrMTYiIGNyczpXaGl0ZXMyMDEyPSIwIiBjcnM6QmxhY2tzMjAxMj0iMCIgY3JzOlRleHR1cmU9IjAiIGNyczpDbGFyaXR5MjAxMj0iLTYiIGNyczpEZWhhemU9IjAiIGNyczpWaWJyYW5jZT0iKzI2IiBjcnM6U2F0dXJhdGlvbj0iMCIgY3JzOlBhcmFtZXRyaWNTaGFkb3dzPSIwIiBjcnM6UGFyYW1ldHJpY0RhcmtzPSIwIiBjcnM6UGFyYW1ldHJpY0xpZ2h0cz0iMCIgY3JzOlBhcmFtZXRyaWNIaWdobGlnaHRzPSIwIiBjcnM6UGFyYW1ldHJpY1NoYWRvd1NwbGl0PSIyNSIgY3JzOlBhcmFtZXRyaWNNaWR0b25lU3BsaXQ9IjUwIiBjcnM6UGFyYW1ldHJpY0hpZ2hsaWdodFNwbGl0PSI3NSIgY3JzOlNoYXJwbmVzcz0iMCIgY3JzOkx1bWluYW5jZVNtb290aGluZz0iMCIgY3JzOkNvbG9yTm9pc2VSZWR1Y3Rpb249IjAiIGNyczpIdWVBZGp1c3RtZW50UmVkPSIwIiBjcnM6SHVlQWRqdXN0bWVudE9yYW5nZT0iMCIgY3JzOkh1ZUFkanVzdG1lbnRZZWxsb3c9IjAiIGNyczpIdWVBZGp1c3RtZW50R3JlZW49IjAiIGNyczpIdWVBZGp1c3RtZW50QXF1YT0iMCIgY3JzOkh1ZUFkanVzdG1lbnRCbHVlPSIwIiBjcnM6SHVlQWRqdXN0bWVudFB1cnBsZT0iMCIgY3JzOkh1ZUFkanVzdG1lbnRNYWdlbnRhPSIwIiBjcnM6U2F0dXJhdGlvbkFkanVzdG1lbnRSZWQ9IjAiIGNyczpTYXR1cmF0aW9uQWRqdXN0bWVudE9yYW5nZT0iMCIgY3JzOlNhdHVyYXRpb25BZGp1c3RtZW50WWVsbG93PSIwIiBjcnM6U2F0dXJhdGlvbkFkanVzdG1lbnRHcmVlbj0iMCIgY3JzOlNhdHVyYXRpb25BZGp1c3RtZW50QXF1YT0iMCIgY3JzOlNhdHVyYXRpb25BZGp1c3RtZW50Qmx1ZT0iMCIgY3JzOlNhdHVyYXRpb25BZGp1c3RtZW50UHVycGxlPSIwIiBjcnM6U2F0dXJhdGlvbkFkanVzdG1lbnRNYWdlbnRhPSIwIiBjcnM6THVtaW5hbmNlQWRqdXN0bWVudFJlZD0iMCIgY3JzOkx1bWluYW5jZUFkanVzdG1lbnRPcmFuZ2U9IjAiIGNyczpMdW1pbmFuY2VBZGp1c3RtZW50WWVsbG93PSIwIiBjcnM6THVtaW5hbmNlQWRqdXN0bWVudEdyZWVuPSIwIiBjcnM6THVtaW5hbmNlQWRqdXN0bWVudEFxdWE9IjAiIGNyczpMdW1pbmFuY2VBZGp1c3RtZW50Qmx1ZT0iMCIgY3JzOkx1bWluYW5jZUFkanVzdG1lbnRQdXJwbGU9IjAiIGNyczpMdW1pbmFuY2VBZGp1c3RtZW50TWFnZW50YT0iMCIgY3JzOlNwbGl0VG9uaW5nU2hhZG93SHVlPSIwIiBjcnM6U3BsaXRUb25pbmdTaGFkb3dTYXR1cmF0aW9uPSIwIiBjcnM6U3BsaXRUb25pbmdIaWdobGlnaHRIdWU9IjAiIGNyczpTcGxpdFRvbmluZ0hpZ2hsaWdodFNhdHVyYXRpb249IjAiIGNyczpTcGxpdFRvbmluZ0JhbGFuY2U9IjAiIGNyczpDb2xvckdyYWRlTWlkdG9uZUh1ZT0iMCIgY3JzOkNvbG9yR3JhZGVNaWR0b25lU2F0PSIwIiBjcnM6Q29sb3JHcmFkZVNoYWRvd0x1bT0iMCIgY3JzOkNvbG9yR3JhZGVNaWR0b25lTHVtPSIwIiBjcnM6Q29sb3JHcmFkZUhpZ2hsaWdodEx1bT0iMCIgY3JzOkNvbG9yR3JhZGVCbGVuZGluZz0iNTAiIGNyczpDb2xvckdyYWRlR2xvYmFsSHVlPSIwIiBjcnM6Q29sb3JHcmFkZUdsb2JhbFNhdD0iMCIgY3JzOkNvbG9yR3JhZGVHbG9iYWxMdW09IjAiIGNyczpBdXRvTGF0ZXJhbENBPSIwIiBjcnM6TGVuc1Byb2ZpbGVFbmFibGU9IjAiIGNyczpMZW5zTWFudWFsRGlzdG9ydGlvbkFtb3VudD0iMCIgY3JzOlZpZ25ldHRlQW1vdW50PSItNDgiIGNyczpWaWduZXR0ZU1pZHBvaW50PSIyNCIgY3JzOkRlZnJpbmdlUHVycGxlQW1vdW50PSIwIiBjcnM6RGVmcmluZ2VQdXJwbGVIdWVMbz0iMzAiIGNyczpEZWZyaW5nZVB1cnBsZUh1ZUhpPSI3MCIgY3JzOkRlZnJpbmdlR3JlZW5BbW91bnQ9IjAiIGNyczpEZWZyaW5nZUdyZWVuSHVlTG89IjQwIiBjcnM6RGVmcmluZ2VHcmVlbkh1ZUhpPSI2MCIgY3JzOlBlcnNwZWN0aXZlVXByaWdodD0iMCIgY3JzOlBlcnNwZWN0aXZlVmVydGljYWw9IjAiIGNyczpQZXJzcGVjdGl2ZUhvcml6b250YWw9IjAiIGNyczpQZXJzcGVjdGl2ZVJvdGF0ZT0iMC4wIiBjcnM6UGVyc3BlY3RpdmVBc3BlY3Q9IjAiIGNyczpQZXJzcGVjdGl2ZVNjYWxlPSIxMDAiIGNyczpQZXJzcGVjdGl2ZVg9IjAuMDAiIGNyczpQZXJzcGVjdGl2ZVk9IjAuMDAiIGNyczpHcmFpbkFtb3VudD0iMCIgY3JzOlBvc3RDcm9wVmlnbmV0dGVBbW91bnQ9IjAiIGNyczpTaGFkb3dUaW50PSIwIiBjcnM6UmVkSHVlPSIwIiBjcnM6UmVkU2F0dXJhdGlvbj0iMCIgY3JzOkdyZWVuSHVlPSIwIiBjcnM6R3JlZW5TYXR1cmF0aW9uPSIwIiBjcnM6Qmx1ZUh1ZT0iMCIgY3JzOkJsdWVTYXR1cmF0aW9uPSIwIiBjcnM6SERSRWRpdE1vZGU9IjAiIGNyczpDb252ZXJ0VG9HcmF5c2NhbGU9IkZhbHNlIiBjcnM6T3ZlcnJpZGVMb29rVmlnbmV0dGU9IkZhbHNlIiBjcnM6VG9uZUN1cnZlTmFtZTIwMTI9IkxpbmVhciIgY3JzOkNhbWVyYVByb2ZpbGU9IkVtYmVkZGVkIiBjcnM6Q2FtZXJhUHJvZmlsZURpZ2VzdD0iNTQ2NTBBMzQxQjVCNUNDQUU4NDQyRDBCNDNBOTJCQ0UiIGNyczpIYXNTZXR0aW5ncz0iVHJ1ZSIgY3JzOkNyb3BUb3A9IjAiIGNyczpDcm9wTGVmdD0iMCIgY3JzOkNyb3BCb3R0b209IjEiIGNyczpDcm9wUmlnaHQ9IjEiIGNyczpDcm9wQW5nbGU9IjAiIGNyczpDcm9wQ29uc3RyYWluVG9XYXJwPSIwIiBjcnM6SGFzQ3JvcD0iRmFsc2UiIGNyczpBbHJlYWR5QXBwbGllZD0iVHJ1ZSI+IDx4bXBNTTpIaXN0b3J5PiA8cmRmOlNlcT4gPHJkZjpsaSBzdEV2dDphY3Rpb249ImRlcml2ZWQiIHN0RXZ0OnBhcmFtZXRlcnM9ImNvbnZlcnRlZCBmcm9tIGltYWdlL2pwZWcgdG8gaW1hZ2Uvdm5kLmFkb2JlLnBob3Rvc2hvcCwgc2F2ZWQgdG8gbmV3IGxvY2F0aW9uIi8+IDxyZGY6bGkgc3RFdnQ6YWN0aW9uPSJzYXZlZCIgc3RFdnQ6aW5zdGFuY2VJRD0ieG1wLmlpZDoxMWQxNjY0Zi1iN2U2LTRhMzYtOWVhMi1mYTBlN2ZlMzM2Y2YiIHN0RXZ0OndoZW49IjIwMjQtMDktMjFUMTU6MTY6NTUtMDU6MDAiIHN0RXZ0OnNvZnR3YXJlQWdlbnQ9IkFkb2JlIFBob3Rvc2hvcCBMaWdodHJvb20gQ2xhc3NpYyAxMy41LjEgKE1hY2ludG9zaCkiIHN0RXZ0OmNoYW5nZWQ9Ii8iLz4gPHJkZjpsaSBzdEV2dDphY3Rpb249ImNvbnZlcnRlZCIgc3RFdnQ6cGFyYW1ldGVycz0iZnJvbSBpbWFnZS92bmQuYWRvYmUucGhvdG9zaG9wIHRvIGFwcGxpY2F0aW9uL3ZuZC5hZG9iZS5waG90b3Nob3AiLz4gPHJkZjpsaSBzdEV2dDphY3Rpb249InNhdmVkIiBzdEV2dDppbnN0YW5jZUlEPSJ4bXAuaWlkOjQxNTU5ZjkyLWNmZmYtNGY0Zi1iMzI2LTM2MzhhZTFjYjI3MSIgc3RFdnQ6d2hlbj0iMjAyNC0wOS0yMVQxNjoyMTowNy0wNTowMCIgc3RFdnQ6c29mdHdhcmVBZ2VudD0iQWRvYmUgUGhvdG9zaG9wIDI1LjkgKE1hY2ludG9zaCkiIHN0RXZ0OmNoYW5nZWQ9Ii8iLz4gPHJkZjpsaSBzdEV2dDphY3Rpb249ImNvbnZlcnRlZCIgc3RFdnQ6cGFyYW1ldGVycz0iZnJvbSBpbWFnZS92bmQuYWRvYmUucGhvdG9zaG9wIHRvIGltYWdlL2pwZWciLz4gPHJkZjpsaSBzdEV2dDphY3Rpb249ImRlcml2ZWQiIHN0RXZ0OnBhcmFtZXRlcnM9ImNvbnZlcnRlZCBmcm9tIGFwcGxpY2F0aW9uL3ZuZC5hZG9iZS5waG90b3Nob3AgdG8gaW1hZ2UvanBlZyIvPiA8cmRmOmxpIHN0RXZ0OmFjdGlvbj0ic2F2ZWQiIHN0RXZ0Omluc3RhbmNlSUQ9InhtcC5paWQ6ZGY5MTgwNzUtMjRhZi00MGI4LWI4ZWYtNjQwZTg2YTA1ZTBhIiBzdEV2dDp3aGVuPSIyMDI0LTA5LTIxVDE2OjIxOjA3LTA1OjAwIiBzdEV2dDpzb2Z0d2FyZUFnZW50PSJBZG9iZSBQaG90b3Nob3AgMjUuOSAoTWFjaW50b3NoKSIgc3RFdnQ6Y2hhbmdlZD0iLyIvPiA8L3JkZjpTZXE+IDwveG1wTU06SGlzdG9yeT4gPHhtcE1NOkRlcml2ZWRGcm9tIHN0UmVmOmluc3RhbmNlSUQ9InhtcC5paWQ6NDE1NTlmOTItY2ZmZi00ZjRmLWIzMjYtMzYzOGFlMWNiMjcxIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjQxNTU5ZjkyLWNmZmYtNGY0Zi1iMzI2LTM2MzhhZTFjYjI3MSIgc3RSZWY6b3JpZ2luYWxEb2N1bWVudElEPSI0NkZBQjBENTgzQTE1NTJCRTVBN0IxOERDNTRCNjlBNiIvPiA8ZGM6Y3JlYXRvcj4gPHJkZjpTZXE+IDxyZGY6bGk+S2lyayBUdWNrPC9yZGY6bGk+IDwvcmRmOlNlcT4gPC9kYzpjcmVhdG9yPiA8ZGM6cmlnaHRzPiA8cmRmOkFsdD4gPHJkZjpsaSB4bWw6bGFuZz0ieC1kZWZhdWx0Ij7CqTIwMjMgS2lyayBUdWNrPC9yZGY6bGk+IDwvcmRmOkFsdD4gPC9kYzpyaWdodHM+IDx4bXBSaWdodHM6VXNhZ2VUZXJtcz4gPHJkZjpBbHQ+IDxyZGY6bGkgeG1sOmxhbmc9IngtZGVmYXVsdCI+QWxsIHVzYWdlIHJpZ2h0czwvcmRmOmxpPiA8L3JkZjpBbHQ+IDwveG1wUmlnaHRzOlVzYWdlVGVybXM+IDxjcnM6VG9uZUN1cnZlUFYyMDEyPiA8cmRmOlNlcT4gPHJkZjpsaT4wLCAwPC9yZGY6bGk+IDxyZGY6bGk+MjU1LCAyNTU8L3JkZjpsaT4gPC9yZGY6U2VxPiA8L2NyczpUb25lQ3VydmVQVjIwMTI+IDxjcnM6VG9uZUN1cnZlUFYyMDEyUmVkPiA8cmRmOlNlcT4gPHJkZjpsaT4wLCAwPC9yZGY6bGk+IDxyZGY6bGk+MjU1LCAyNTU8L3JkZjpsaT4gPC9yZGY6U2VxPiA8L2NyczpUb25lQ3VydmVQVjIwMTJSZWQ+IDxjcnM6VG9uZUN1cnZlUFYyMDEyR3JlZW4+IDxyZGY6U2VxPiA8cmRmOmxpPjAsIDA8L3JkZjpsaT4gPHJkZjpsaT4yNTUsIDI1NTwvcmRmOmxpPiA8L3JkZjpTZXE+IDwvY3JzOlRvbmVDdXJ2ZVBWMjAxMkdyZWVuPiA8Y3JzOlRvbmVDdXJ2ZVBWMjAxMkJsdWU+IDxyZGY6U2VxPiA8cmRmOmxpPjAsIDA8L3JkZjpsaT4gPHJkZjpsaT4yNTUsIDI1NTwvcmRmOmxpPiA8L3JkZjpTZXE+IDwvY3JzOlRvbmVDdXJ2ZVBWMjAxMkJsdWU+IDxjcnM6UG9pbnRDb2xvcnM+IDxyZGY6U2VxPiA8cmRmOmxpPi0xLjAwMDAwMCwgLTEuMDAwMDAwLCAtMS4wMDAwMDAsIC0xLjAwMDAwMCwgLTEuMDAwMDAwLCAtMS4wMDAwMDAsIC0xLjAwMDAwMCwgLTEuMDAwMDAwLCAtMS4wMDAwMDAsIC0xLjAwMDAwMCwgLTEuMDAwMDAwLCAtMS4wMDAwMDAsIC0xLjAwMDAwMCwgLTEuMDAwMDAwLCAtMS4wMDAwMDAsIC0xLjAwMDAwMCwgLTEuMDAwMDAwLCAtMS4wMDAwMDAsIC0xLjAwMDAwMDwvcmRmOmxpPiA8L3JkZjpTZXE+IDwvY3JzOlBvaW50Q29sb3JzPiA8SXB0YzR4bXBDb3JlOkNyZWF0b3JDb250YWN0SW5mbyBJcHRjNHhtcENvcmU6Q2lVcmxXb3JrPSJraXJrdHVjay5jb20iIElwdGM0eG1wQ29yZTpDaUVtYWlsV29yaz0ia2lya3R1Y2tAa2lya3R1Y2suY29tIiBJcHRjNHhtcENvcmU6Q2lUZWxXb3JrPSI1MTItMzI4LTg4ODEiIElwdGM0eG1wQ29yZTpDaUFkckV4dGFkcj0iQXVzdGluLCBUZXhhcyIvPiA8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPiA8L3g6eG1wbWV0YT4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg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" alt="The Rev. Jeehei Park, PhD"></div>
+      <div class="badge"><b>Tenured, Feb 2026</b><span>Unanimous Board approval</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DISTINCTIVES ============ -->
+<section id="distinct" style="padding-top:70px">
+  <div class="wrap">
+    <span class="eyebrow"><span>What sets her apart</span></span>
+    <h2>Five distinctives</h2>
+    
+    <p class="lead">Drawn from her public writing and work: what makes her voice distinct among New Testament scholars.</p>
+    <div class="dist">
+      <div class="card rv"><div class="n">α</div><h3>“Heterogeneous unity”</h3><p>Reads Paul as a critical participant in Greek and Roman cosmopolitanism and names a unity in which differences are respected, not homogenized.</p></div>
+      <div class="card rv"><div class="n">β</div><h3>Two-tongued scholarship</h3><p>As an immigrant scholar whose first language is Korean, she asks whether her Korean way of thinking can “make cracks” in English-centered scholarship.</p></div>
+      <div class="card rv"><div class="n">γ</div><h3>Reading the NT in stone</h3><p>A scholar of material culture who teaches on site: a Jewish merchant’s shop at Sardis, an inscription in Pergamon hailing the emperor as <i>kyrios</i>, the Via Egnatia.</p></div>
+      <div class="card rv"><div class="n">δ</div><h3>A bridge between traditions</h3><p>An ordained United Methodist deacon teaching at an Episcopal seminary, formed at Yonsei, Harvard and Fordham.</p></div>
+      <div class="card rv"><div class="n">ε</div><h3>A voice for an equitable guild</h3><p>Has spoken on systemic racism in hiring in biblical studies, arguing that naming one’s standpoint is self-awareness, not a threat to rigor.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="about">
+  <div class="wrap grid">
+    <div class="rv">
+      <span class="eyebrow"><span>Profile</span></span>
+      <h2>From Yonsei to Austin</h2>
+      
+      
+      <p>The Rev. Jeehei (pronounced “jee-hay”) Park, PhD, joined the faculty of Seminary of the Southwest in 2021, after teaching at General Theological Seminary. She holds an MDiv (New Testament and Early Christianity) from Harvard Divinity School and a PhD in Christianity in Antiquity from Fordham University.</p>
+      <p>Her research and teaching interests include the New Testament, race/ethnicity in the Roman world, material culture in early Christianity, and decolonial and postcolonial theories and theologies. She is an ordained deacon in The United Methodist Church and was granted tenure and promotion to Associate Professor in February 2026.</p>
+      <div class="card" style="margin-top:22px;background:var(--gold-2);border-color:#eadbb8">
+        
+        <p style="margin:0;font-weight:600">“I believe we are living out what Paul teaches about community building — it is never perfect, yet we press on together with purpose and hope.”</p>
+        <div class="src" style="margin-top:8px"><span>On her promotion, Mar 4, 2026</span> · <a href="https://ssw.edu/the-rev-jeehei-park-phd-promoted-to-associate-professor-of-new-testament" target="_blank">ssw.edu</a></div>
+      </div>
+      <div class="honors">
+        <span class="tag gold">Forum for Theological Exploration · Dissertation Fellowship</span>
+        <span class="tag gold">Louisville Institute · Postdoctoral Fellowship</span>
+      </div>
+    </div>
+    <div class="rv">
+      <ul class="timeline">
+        <li><div class="y">BA · ThM</div><div class="t">Yonsei University</div><div class="d">Bachelor’s and ThM</div></li>
+        <li><div class="y">MDiv</div><div class="t">Harvard Divinity School</div><div class="d">Concentration in New Testament and Early Christianity</div></li>
+        <li><div class="y">PhD · 2019</div><div class="t">Fordham University</div><div class="d">Christianity in Antiquity. Dissertation: “All Citizens of Christ”</div></li>
+        <li><div class="y">~2021</div><div class="t">General Theological Seminary</div><div class="d">Assistant Professor of New Testament, New York</div></li>
+        <li><div class="y">2021</div><div class="t">Seminary of the Southwest</div><div class="d">Assistant Professor of New Testament, Austin</div></li>
+        <li><div class="y">2022</div><div class="t">Brill</div><div class="d">First monograph published</div></li>
+        <li><div class="y">2026</div><div class="t">Associate Professor with tenure</div><div class="d">Unanimously approved, February 2026</div></li>
+      </ul>
+      <p class="src">Sources: <a href="https://ssw.edu/profile/jeehei-park/" target="_blank">SSW profile</a> · <a href="https://research.library.fordham.edu/dissertations/AAI22616809" target="_blank">Fordham</a> · <a href="https://ssw.edu/southwest-announces-appointment-of-two-new-full-time-faculty-members" target="_blank">SSW 2021</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESEARCH ============ -->
+<section id="research">
+  <div class="wrap">
+    <span class="eyebrow"><span>Research</span></span>
+    <h2>Four lines of inquiry</h2>
+    <div class="rgrid">
+      <div class="card rv"><div class="ic">Παῦλος</div><h3>Paul and community</h3><p>Citizenship and unity language in Philippians, 1 Corinthians, Galatians and Romans; reading Corinthian conflict as pastoral care.</p></div>
+      <div class="card rv"><div class="ic">ἔθνος</div><h3>Race/ethnicity in Rome</h3><p>How lines between Jew and gentile, Greek and “barbarian” were drawn through language and power.</p></div>
+      <div class="card rv"><div class="ic">λίθος</div><h3>Material culture</h3><p>Inscriptions, shops, roads and temples: the everyday world where the first believers made a living.</p></div>
+      <div class="card rv"><div class="ic">κόσμος</div><h3>Decolonial readings</h3><p>Hermeneutics that hold minority standpoints and rigor together, and the decolonizing of the guild.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BOOK ============ -->
+<section id="book" style="background:var(--paper-2)">
+  <div class="wrap book-feature">
+    <div class="cover3d rv">
+      <div class="c">
+        <small>Biblical Interpretation Series · 201</small>
+        <div><b>All Citizens of Christ</b><br><br><i>A Cosmopolitan Reading of Unity and Diversity in Paul’s Letters</i></div>
+        <div class="au">Jeehei Park<br><small>BRILL · 2022</small></div>
+      </div>
+    </div>
+    <div class="rv">
+      <span class="eyebrow"><span>Featured book</span></span>
+      <h2>All Citizens of Christ</h2>
+      
+      <p class="quote">Paul put forward a <em>“heterogeneous unity” in which human differences are equally respected and embraced.</em></p>
+      
+      <p>Park proposes Greek and Roman cosmopolitanism as a constructive category for reading human diversity and communal unity in Paul. Believers, whose true citizenship is in heaven, are united through shared experience and practice such as baptism and hospitality, not by the nullification of their ethnic and social identities. That new identity is connectional and progressive, moving outward from the <i>ekklēsia</i>.</p>
+      <dl class="meta">
+        <dt>Publisher</dt><dd>Brill, Biblical Interpretation Series vol. 201</dd>
+        <dt>Published</dt><dd>2022 (eBook Oct 10, 2022) · 176 pp.</dd>
+        <dt>ISBN</dt><dd>978-90-04-52208-4 (eBook)</dd>
+        <dt>Reception</dt><dd>Book panel, Southwest Commission on Religious Studies, 2023</dd>
+      </dl>
+      <a class="btn solid" href="https://www.degruyterbrill.com/document/isbn/9789004522084/html" target="_blank">Brill <span>page</span> →</a>
+      <p class="src" style="margin-top:14px"><span>Cover shown is a placeholder graphic.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHERE TO START ============ -->
+<section id="start">
+  <div class="wrap">
+    <span class="eyebrow"><span>Where to start</span></span>
+    <h2>A path for every reader</h2>
+    <div class="paths">
+      <div class="card rv"><span class="tag">For preachers</span><h3>If you preach</h3>
+        <ul>
+          <li><a href="https://www.workingpreacher.org/commentaries/revised-common-lectionary/fourth-sunday-after-epiphany-2/commentary-on-1-corinthians-81-13-6" target="_blank">1 Corinthians 8:1–13</a> </li>
+          <li><a href="https://www.workingpreacher.org/commentaries/revised-common-lectionary/fifth-sunday-after-epiphany-2/commentary-on-1-corinthians-916-23-6" target="_blank">1 Corinthians 9:16–23</a> </li>
+          <li><a href="https://www.workingpreacher.org/authors/jeehei-park" target="_blank">Working Preacher <span>all commentaries</span></a></li>
+        </ul></div>
+      <div class="card rv"><span class="tag">For scholars</span><h3>If you research</h3>
+        <ul>
+          <li><a href="https://www.degruyterbrill.com/document/isbn/9789004522084/html" target="_blank">All Citizens of Christ</a> (Brill, 2022)</li>
+          <li><a href="https://syndicate.network/symposia/biblical-studies/contesting-languages/" target="_blank">“You Are What You Speak”</a> (Syndicate, 2024)</li>
+          <li><a href="https://research.library.fordham.edu/dissertations/AAI22616809" target="_blank"><span>Dissertation abstract</span></a> (Fordham, 2019)</li>
+        </ul></div>
+      <div class="card rv"><span class="tag">For congregations</span><h3>If you lead a group</h3>
+        <ul>
+          <li><a href="https://ssw.edu/lenten-reflection-the-rev-jeehei-park" target="_blank">Lenten Reflection: A Season of Pivots</a> </li>
+          <li><a href="https://openbookssw.org/post/reentry-as-faithful-proclamation/" target="_blank">Reentry as Faithful Proclamation</a> (2024)</li>
+          <li><a href="https://ssw.edu/travel-seminar-2025/" target="_blank"><span>Travel seminar story</span></a></li>
+        </ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACTIVITIES ============ -->
+<section id="activities" style="background:var(--paper-2)">
+  <div class="wrap">
+    <span class="eyebrow"><span>Talks &amp; academic service</span></span>
+    <h2>At the lectern and in the guild</h2>
+    <div class="acts">
+      <div class="card act rv"><div class="yr">2022<small>Mar 4–6</small></div><div><h3>Systemic racism in hiring in Biblical Studies</h3><p>Regional AAR/SBL meeting, Irving, Texas. Challenged the split between what the Bible “actually” says and minority readings.</p><span class="src"><a href="https://ssw.edu/faculty-and-students-represent-southwest-at-biblical-literature-conference" target="_blank">ssw.edu</a></span></div></div>
+      <div class="card act rv"><div class="yr">2023<small>Mar 3–5</small></div><div><h3>SWCRS program co-chair; book panel</h3><p>Co-chair, New Testament and Early Christianity program. Panel on her book with Rod Caruthers, Patricia Duncan and Jeremy Williams.</p><span class="src"><a href="https://ssw.edu/southwest-students-and-professors-attend-southwest-commission-on-religious-studies-conference" target="_blank">ssw.edu</a></span></div></div>
+      <div class="card act rv"><div class="yr">2024<small>Syndicate</small></div><div><h3>“You Are What You Speak”</h3><p>Symposium on Ekaputra Tupamahu’s <i>Contesting Languages</i>, with Greg Carey and Amos Yong, responding from four of her identities.</p><span class="src"><a href="https://syndicate.network/symposia/biblical-studies/contesting-languages/" target="_blank">syndicate.network</a></span></div></div>
+      <div class="card act rv"><div class="yr">2024–<small>Working Preacher</small></div><div><h3>Lectionary commentaries, Working Preacher</h3><p>Commentaries on Ephesians 3, 1 Peter 3, 2 Corinthians 5–6 (Ash Wednesday), 1 Corinthians 8 and 9.</p><span class="src"><a href="https://www.workingpreacher.org/authors/jeehei-park" target="_blank">workingpreacher.org</a></span></div></div>
+      <div class="card act rv"><div class="yr">2025<small>May 24 – Jun 6</small></div><div><h3>Led travel seminar to Türkiye and Greece</h3><p>A program she proposed and revived; co-led with Dr. Rod Caruthers (APTS), 18 travelers, 12 sites. “Not a pilgrimage to follow the footsteps of Paul.”</p><span class="src"><a href="https://ssw.edu/travel-seminar-2025/" target="_blank">ssw.edu</a></span></div></div>
+      <div class="card act rv"><div class="yr">2025–26<small>Mentoring · Chapel</small></div><div><h3>Thesis mentoring and chapel preaching</h3><p>Faculty mentor for an MAR thesis on Acts (defended Dec 2, 2025; student began a PhD at Brite). 2026 Lenten video reflection; chapel sermons.</p><span class="src"><a href="https://ssw.edu/southwest-senior-defends-mar-thesis-begins-phd-in-new-testament" target="_blank">ssw.edu</a></span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MAP ============ -->
+<section id="map">
+  <div class="wrap">
+    <span class="eyebrow"><span>The NT on the ground</span></span>
+    <h2>A map of the first believers’ world</h2>
+    
+    <p class="lead">The twelve stops of the 2025 travel seminar. Tap a point to see the text and research connected to it.</p>
+    <div class="mapbox">
+      <div class="map rv">
+        <svg id="msvg" viewBox="0 0 800 500" role="img" aria-label="Map of travel seminar sites"></svg>
+      </div>
+      <div class="card place-info rv" id="pinfo"></div>
+    </div>
+    <p class="src" style="margin-top:10px"><span>Schematic map positioned by latitude/longitude; coastline omitted. Route follows the order listed in the article.</span></p>
+  </div>
+</section>
+
+<!-- ============ PREACHING & WRITING ============ -->
+<section id="preaching" style="background:var(--paper-2)">
+  <div class="wrap">
+    <span class="eyebrow"><span>Preaching &amp; writing</span></span>
+    <h2>Words from the pulpit</h2>
+    <div class="vids">
+      <a class="vid rv" href="https://youtu.be/t9MaoGwWLfY" target="_blank"><div class="th"><img loading="lazy" src="https://i.ytimg.com/vi/t9MaoGwWLfY/hqdefault.jpg" alt=""></div><b>Chapel sermon</b><span>May 7, 2026 · Seminary of the Southwest</span></a>
+      <a class="vid rv" href="https://youtu.be/KaUHP_qDcBo" target="_blank"><div class="th"><img loading="lazy" src="https://i.ytimg.com/vi/KaUHP_qDcBo/hqdefault.jpg" alt=""></div><b>Chapel sermon</b><span>April 21, 2026 · Seminary of the Southwest</span></a>
+      <a class="vid rv" href="https://youtu.be/tX9CC2ZK-2o" target="_blank"><div class="th"><img loading="lazy" src="https://i.ytimg.com/vi/tX9CC2ZK-2o/hqdefault.jpg" alt=""></div><b>Chapel sermon</b><span>December 8, 2025 · Seminary of the Southwest</span></a>
+    </div>
+    <div class="writing">
+      <div class="card rv"><h3>Lectionary commentaries</h3>
+        <ul class="wlist">
+          <li><a href="https://www.workingpreacher.org/commentaries/revised-common-lectionary/epiphany-of-our-lord/commentary-on-ephesians-31-12-14" target="_blank">Ephesians 3:1–12</a><span>Epiphany</span></li>
+          <li><a href="https://www.workingpreacher.org/commentaries/revised-common-lectionary/first-sunday-in-lent-2/commentary-on-1-peter-318-22-6" target="_blank">1 Peter 3:18–22</a><span>Lent 1 · B</span></li>
+          <li><a href="https://www.workingpreacher.org/commentaries/revised-common-lectionary/ash-wednesday/commentary-on-2-corinthians-520b-610-16" target="_blank">2 Corinthians 5:20b–6:10</a><span>Ash Wednesday</span></li>
+          <li><a href="https://www.workingpreacher.org/commentaries/revised-common-lectionary/fifth-sunday-after-epiphany-2/commentary-on-1-corinthians-916-23-6" target="_blank">1 Corinthians 9:16–23</a><span>Epiphany 5 · B</span></li>
+          <li><a href="https://www.workingpreacher.org/commentaries/revised-common-lectionary/fourth-sunday-after-epiphany-2/commentary-on-1-corinthians-81-13-6" target="_blank">1 Corinthians 8:1–13</a><span>Jan 28, 2024</span></li>
+        </ul></div>
+      <div class="card rv"><h3>Essays &amp; reflections</h3>
+        <ul class="wlist">
+          <li><a href="https://ssw.edu/lenten-reflection-the-rev-jeehei-park" target="_blank">A Season of Pivots (Lenten Reflection)</a><span>2026</span></li>
+          <li><a href="https://ssw.edu/travel-seminar-2025/" target="_blank">Exploring Early Christianity: A Travel Seminar</a><span>Aug 2025</span></li>
+          <li><a href="https://openbookssw.org/post/reentry-as-faithful-proclamation/" target="_blank">Reentry as Faithful Proclamation</a><span>Oct 2024</span></li>
+          <li><a href="https://syndicate.network/symposia/biblical-studies/contesting-languages/" target="_blank">You Are What You Speak</a><span>2024</span></li>
+          <li><a href="https://openbookssw.org/post/category/prayers-and-practices/?tag=jeehei-park" target="_blank">Advent Meditations · Open Book</a><span>—</span></li>
+        </ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VOICE ============ -->
+<section class="voice">
+  <div class="wrap">
+    <span class="eyebrow"><span>In her words</span></span>
+    <blockquote>“Can my Korean way of speaking and thinking penetrate English, make cracks, big and small, and eventually decenter it?”</blockquote>
+    
+    <div class="src">“You Are What You Speak,” Syndicate, 2024 · <span>original English</span></div>
+    <div class="two">
+      
+      <p>“Translation is an interpretation no matter how thoroughly it is done.” She treats the everyday translation immigrants do in their heads as a resource for reading Scripture, setting Paul’s Greek-dominant world beside today’s English-dominant guild.</p>
+      
+      <p>“I encouraged students to imagine the world in which the earliest followers of Christ lived—earning their livelihoods, engaging with people of varied backgrounds, and passing by temples dedicated to the imperial cult.” (Travel seminar, 2025)</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISION ============ -->
+<section id="vision">
+  <div class="wrap">
+    <span class="eyebrow"><span>Looking ahead</span></span>
+    <h2>Questions and plans for the next decade</h2>
+    
+    <p class="lead">The “open questions” are ones she has raised in print. The “proposals” are future projects suggested for discussion and should be confirmed with her before publishing.</p>
+
+    <div class="questions">
+      <div class="q rv"><span class="tag">Open question</span><p style="margin-top:10px">How does Paul’s own identity as a diaspora Jew bolster his intention to subdue tongues in Corinth?</p><span class="src">Syndicate 2024</span></div>
+      <div class="q rv"><span class="tag">Open question</span><p style="margin-top:10px">Could a linguistic struggle have played a role in the generational conflict behind 1 Clement?</p><span class="src">Syndicate 2024</span></div>
+      <div class="q rv"><span class="tag">Open question</span><p style="margin-top:10px">How can minoritized languages and voices, ancient and modern, move from the margins to the center?</p><span class="src">Syndicate 2024</span></div>
+    </div>
+
+    <div class="vgrid">
+      <div class="card rv"><span class="tag draft">Proposal</span><div class="yr">2027 –</div><h3>Cosmopolis Atlas</h3><p>An open digital atlas of material culture in Paul’s cities, growing from the map above into 3D inscription viewers and teaching modules.</p></div>
+      <div class="card rv"><span class="tag draft">Proposal</span><div class="yr">2027 –</div><h3>Two-Tongue Lectionary Notes</h3><p>Bilingual Korean–English lectionary notes and a short podcast for diaspora congregations where generations and languages share one table.</p></div>
+      <div class="card rv"><span class="tag draft">Proposal</span><div class="yr">2028 –</div><h3>Translation in the Age of AI</h3><p>Building on “translation is interpretation”: a course and workshop on how machine translation and AI summaries shift interpretive power.</p></div>
+      <div class="card rv"><span class="tag draft">Proposal</span><div class="yr">2027 –</div><h3>Citizens of Heaven, online</h3><p>A free four-week course for congregations based on the book, practicing heterogeneous unity in a multicultural age.</p></div>
+      <div class="card rv"><span class="tag draft">Proposal</span><div class="yr">2027 –</div><h3>Keeping the Call mentoring</h3><p>She has written of meeting women students who gave up their call because churches would not ordain them; a mentoring network for women and minoritized students.</p></div>
+      <div class="card rv"><span class="tag draft">Proposal</span><div class="yr">2026 –</div><h3>A regular travel seminar</h3><p>Building on 2025: a biennial program with pre-trip lectures, field journals and a public presentation afterward.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="contact" style="background:var(--paper-2)">
+  <div class="wrap grid">
+    <div class="rv">
+      <span class="eyebrow"><span>Invite &amp; contact</span></span>
+      <h2>Lectures, preaching, collaboration</h2>
+      
+      <p>Invitations for lectures, preaching, conference papers, Bible studies and bilingual Korean–English events are welcome.</p>
+      <dl class="meta">
+        <dt>Email</dt><dd><a href="mailto:jeehei.park@ssw.edu">jeehei.park@ssw.edu</a></dd>
+        <dt>Phone</dt><dd>512-472-4311</dd>
+        <dt>Address</dt><dd>Seminary of the Southwest<br>501 East 32nd Street, Austin, TX 78705</dd>
+        <dt>Faculty page</dt><dd><a href="https://ssw.edu/profile/jeehei-park/" target="_blank">ssw.edu/profile/jeehei-park</a></dd>
+      </dl>
+    </div>
+    <form class="invite card rv" id="invite">
+      <label><span>Name</span><input name="name" required=""></label>
+      <label><span>Organization</span><input name="org"></label>
+      <label><span>Request</span>
+        <select name="type"><option>Lecture</option><option>Sermon</option><option>Conference</option><option>Bible study</option><option>Media interview</option></select></label>
+      <label><span>Date</span><input name="date" type="date"></label>
+      <label class="full"><span>Details</span><textarea name="msg"></textarea></label>
+      <div class="full"><button class="btn solid" type="submit"><span>Send by email</span></button></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:var(--ink-2)">
+      <b>The Rev. Jeehei Park, PhD</b><span>Draft · based on public sources as of Dec 1, 2026</span>
+    </div>
+    <div style="margin-top:14px"><span>Sources</span></div>
+    <ol>
+      <li><a href="https://ssw.edu/profile/jeehei-park/" target="_blank">SSW faculty profile</a></li>
+      <li><a href="https://ssw.edu/the-rev-jeehei-park-phd-promoted-to-associate-professor-of-new-testament" target="_blank">SSW, promotion news (2026.3.4)</a></li>
+      <li><a href="https://ssw.edu/southwest-announces-appointment-of-two-new-full-time-faculty-members" target="_blank">SSW, faculty appointment (2021.6.4)</a></li>
+      <li><a href="https://www.degruyterbrill.com/document/isbn/9789004522084/html" target="_blank">Brill / De Gruyter, All Citizens of Christ</a></li>
+      <li><a href="https://research.library.fordham.edu/dissertations/AAI22616809" target="_blank">Fordham dissertation abstract (2019)</a></li>
+      <li><a href="https://ssw.edu/faculty-and-students-represent-southwest-at-biblical-literature-conference" target="_blank">SSW, regional AAR/SBL (2022)</a></li>
+      <li><a href="https://ssw.edu/southwest-students-and-professors-attend-southwest-commission-on-religious-studies-conference" target="_blank">SSW, SWCRS (2023)</a></li>
+      <li><a href="https://syndicate.network/symposia/biblical-studies/contesting-languages/" target="_blank">Syndicate, Contesting Languages symposium (2024)</a></li>
+      <li><a href="https://www.workingpreacher.org/authors/jeehei-park" target="_blank">Working Preacher author page</a></li>
+      <li><a href="https://ssw.edu/travel-seminar-2025/" target="_blank">SSW, travel seminar (2025)</a></li>
+      <li><a href="https://ssw.edu/southwest-senior-defends-mar-thesis-begins-phd-in-new-testament" target="_blank">SSW, MAR thesis defense (2026.2.11)</a></li>
+      <li><a href="https://ssw.edu/lenten-reflection-the-rev-jeehei-park" target="_blank">SSW, Lenten Reflection (2026)</a></li>
+      <li><a href="https://openbookssw.org/post/reentry-as-faithful-proclamation/" target="_blank">Open Book, Reentry as Faithful Proclamation (2024)</a></li>
+    </ol>
+  </div>
+</footer>
+
+<script>
+(function(){
+  const html=document.documentElement;
+  html.lang='en';
+  // ---- mobile nav ----
+  const nav=document.getElementById('nav');
+  document.getElementById('burger').onclick=()=>nav.classList.toggle('open');
+  nav.querySelectorAll('a').forEach(a=>a.onclick=()=>nav.classList.remove('open'));
+
+  // ---- Bible intro ----
+  const intro=document.getElementById('intro');
+  let timer;
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function close(){clearTimeout(timer);intro.classList.add('out');html.classList.remove('intro-on');setTimeout(()=>{intro.style.display='none';},750);}
+  function play(){
+    if(reduce)return;
+    intro.style.display='';intro.classList.remove('out','play');void intro.offsetWidth;
+    html.classList.add('intro-on');intro.classList.add('play');
+    timer=setTimeout(close,5200);
+  }
+  intro.addEventListener('click',close);
+  document.getElementById('replay').onclick=play;
+  if(sessionStorage.getItem('jp-intro')){intro.style.display='none';}else{sessionStorage.setItem('jp-intro','1');play();}
+
+  // ---- reveal ----
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
+  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+  // ---- map ----
+  const P=[
+   {id:'istanbul',n:'Istanbul',lon:28.98,lat:41.01,ref:'Byzantion · Constantinople',en:'Ancient Byzantion, later Constantinople; the seminar’s starting point.'},
+   {id:'ephesos',n:'Ephesos',lon:27.34,lat:37.94,ref:'Acts 19 · Ephesians',en:'Paul’s long base in Asia. She wrote a Working Preacher commentary on Ephesians 3:1–12.'},
+   {id:'sardis',n:'Sardis',lon:28.04,lat:38.49,ref:'Rev 3:1–6',en:'They stood in a third-century shop in the heart of Sardis owned by a Jewish merchant: everyday life of the earliest believers.'},
+   {id:'pergamon',n:'Pergamon',lon:27.18,lat:39.13,ref:'Rev 2:12–17',en:'They read an inscription hailing a Roman emperor as <i>kyrios</i>, showing how political “Jesus is Lord” was.'},
+   {id:'assos',n:'Assos',lon:26.34,lat:39.49,ref:'Acts 20:13–14',en:'Where Paul, having gone on foot from Troas, rejoined his companions by ship.'},
+   {id:'kavala',n:'Kavala',lon:24.41,lat:40.94,ref:'Acts 16:11',en:'Ancient Neapolis, Paul’s first landing in Europe and a gateway to the Via Egnatia.'},
+   {id:'philippi',n:'Philippi',lon:24.29,lat:41.01,ref:'Phil 1:27 · 3:20',en:'A Roman colony. Philippians, with its “citizenship in heaven,” is the heart of her book. They walked the Via Egnatia here.'},
+   {id:'thessaloniki',n:'Thessaloniki',lon:22.94,lat:40.64,ref:'1–2 Thessalonians',en:'Macedonian capital on the Via Egnatia; recipients of Paul’s earliest surviving letter.'},
+   {id:'meteora',n:'Meteora',lon:21.63,lat:39.72,ref:'Byzantine monasticism',en:'Monasteries on the rocks: the long afterlife of early Christian faith.'},
+   {id:'delphi',n:'Delphi',lon:22.50,lat:38.48,ref:'Gallio inscription · Acts 18:12',en:'Source of the Gallio inscription, a key anchor for dating Paul’s stay in Corinth.'},
+   {id:'corinth',n:'Corinth',lon:22.88,lat:37.91,ref:'1 Cor 8–9 · 14',en:'A polyglot port. Her writing on food offered to idols (ch. 8), call over rights (ch. 9) and tongues (ch. 14) all centers here.'},
+   {id:'athens',n:'Athens',lon:23.73,lat:37.98,ref:'Acts 17',en:'The Areopagus; the city of Stoic and Cynic cosmopolitanism, Paul’s philosophical interlocutors.'}
+  ];
+  const X=lon=>20+(lon-21)/(29.6-21)*760, Y=lat=>20+(41.7-lat)/(41.7-37.4)*450;
+  const svg=document.getElementById('msvg'), NS='http://www.w3.org/2000/svg';
+  const el=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e;};
+  for(let i=0;i<=8;i++){el('line',{x1:20+i*95,y1:10,x2:20+i*95,y2:490,stroke:'#dde9f1','stroke-width':1});}
+  for(let i=0;i<=5;i++){el('line',{x1:10,y1:20+i*94,x2:790,y2:20+i*94,stroke:'#dde9f1','stroke-width':1});}
+  [['MACEDONIA',22.4,41.45],['ACHAIA',21.9,38.15],['ASIA',28.3,39.9],['AEGEAN SEA',24.6,38.9]].forEach(([t,lo,la])=>{const e=el('text',{x:X(lo),y:Y(la),'text-anchor':'middle',fill:'#9fb6c6',style:'font:600 13px Pretendard,sans-serif;letter-spacing:.3em'});e.textContent=t;});
+  el('polyline',{points:P.map(p=>X(p.lon)+','+Y(p.lat)).join(' '),fill:'none',stroke:'#1f6f9c','stroke-width':1.6,'stroke-dasharray':'5 6',opacity:.55});
+  const egn=['kavala','philippi','thessaloniki'].map(id=>P.find(p=>p.id===id));
+  el('polyline',{points:egn.map(p=>X(p.lon)+','+Y(p.lat)).join(' '),fill:'none',stroke:'#b48a3c','stroke-width':4,opacity:.55,'stroke-linecap':'round'});
+  const info=document.getElementById('pinfo');
+  const below={philippi:-1,kavala:1,assos:1,corinth:1,athens:1,delphi:-1};
+  const show=p=>{svg.querySelectorAll('.pt').forEach(g=>g.classList.toggle('on',g.dataset.id===p.id));
+    info.innerHTML=`<span class="tag">${p.ref}</span><h3>${p.n}</h3><p>${p.en}</p><p class="src">Gold line: Via Egnatia segment</p>`;};
+  P.forEach(p=>{const g=el('g',{class:'pt','data-id':p.id,tabindex:0});
+    el('circle',{class:'pulse',cx:X(p.lon),cy:Y(p.lat),r:14},g);
+    el('circle',{class:'dot',cx:X(p.lon),cy:Y(p.lat),r:7},g);
+    const dy=(below[p.id]===1)?24:-14;
+    const t=el('text',{x:X(p.lon)+(p.id==='philippi'?-12:0),y:Y(p.lat)+dy,'text-anchor':p.id==='philippi'?'end':'middle'},g);t.textContent=p.n;
+    g.addEventListener('click',()=>show(p));g.addEventListener('keydown',e=>{if(e.key==='Enter')show(p);});});
+  show(P[6]);
+
+  // ---- invite form -> mailto ----
+  document.getElementById('invite').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);
+    const body=`Name: ${f.get('name')}\nOrganization: ${f.get('org')}\nRequest: ${f.get('type')}\nDate: ${f.get('date')}\n\n${f.get('msg')}`;
+    location.href='mailto:jeehei.park@ssw.edu?subject='+encodeURIComponent('Invitation: '+f.get('type'))+'&body='+encodeURIComponent(body);});
+})();
+</script>
+
+
+</body></html>
