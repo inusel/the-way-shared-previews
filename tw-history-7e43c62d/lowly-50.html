@@ -236,6 +236,11 @@ h1,h2,h3,.intro-quote{font-weight:700!important;letter-spacing:-.035em!important
 .v-table th{background:#eaf0e6;font-size:12px;font-weight:600;color:#33513f;letter-spacing:.02em}
 .v-table td:first-child{font-weight:600;color:#2f4d3a;white-space:nowrap}
 .v-table tr:last-child td{border-bottom:0}
+/* 한 편의 구성 01–05 다섯 항목: 한 줄에 고르게, 좁아지면 가운데 정렬로 접힘 */
+.fmt-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.fmt{flex:0 1 calc((100% - 48px)/5);min-width:0;padding:22px 20px}
+@media(max-width:1100px){.fmt{flex-basis:calc((100% - 24px)/3)}}
+@media(max-width:740px){.fmt{flex-basis:100%;padding:20px 18px}}
 .v-wrap{overflow-x:auto;border:1px solid #e2e9de}
 .v-note{margin:20px 0 0;padding:18px 22px;background:#fff;border-left:3px solid #c3ae86;font-size:13px;line-height:1.9;color:#6a6152}
 .person-link{display:inline-block;margin-top:12px;padding-top:10px;border-top:1px solid #e8ede4;font-size:12.5px;font-weight:600;color:var(--green)}
@@ -348,15 +353,14 @@ h1,h2,h3,.intro-quote{font-weight:700!important;letter-spacing:-.035em!important
 <article class="fmt"><small>03</small><h3>기억할 한 문장</h3><p>그가 남긴 말이나 글 가운데 오늘 우리에게 남기고 싶은 한 문장을 고릅니다.</p></article>
 <article class="fmt"><small>04</small><h3>연표</h3><p>태어나고 부르심을 받고 섬기다 떠나기까지, 삶의 주요 장면을 정리합니다.</p></article>
 <article class="fmt"><small>05</small><h3>찾아가 볼 곳</h3><p>기념관, 묘소, 그가 섬긴 자리처럼 지금 찾아갈 수 있는 곳을 안내합니다.</p></article>
-<article class="fmt"><small>06</small><h3>출처</h3><p>모든 편에 출처를 달고, 확인되지 않은 이야기는 싣지 않습니다.</p></article>
 </div></div></section>
 <section class="section after" id="after"><div class="wrap"><div class="section-head"><div><div class="eyebrow rule">After the series</div><h2>연재가 끝나면</h2></div><p>매주 쌓인 이야기는 선교사 디지털 아카이브에 모이고, 책이 됩니다.</p></div>
 <div class="after-grid">
 <article class="aft"><small>E-BOOK</small><h3>갈래별 전자책</h3><p>한 갈래의 연재가 끝날 때마다 전자책으로 묶어 교회와 소그룹에 보급합니다.</p></article>
 <article class="aft"><small>BOOK</small><h3>50인 완간본</h3><p>50인의 이야기를 모두 모아 다음 세대를 위한 종이책과 전자책으로 펴냅니다.</p></article>
-<article class="aft"><small>ARCHIVE</small><h3>디지털 아카이브</h3><p>연재에 쓰인 사진과 문서, 출처를 선교사 디지털 아카이브에 함께 모읍니다.</p></article>
+<article class="aft"><small>ARCHIVE</small><h3>디지털 아카이브</h3><p>연재에 쓰인 사진과 문서를 선교사 디지털 아카이브에 함께 모읍니다.</p></article>
 </div>
-<p class="verify">리포트 안내 · 50인 명단과 선정 기준은 이 페이지에 공개했습니다. 감수: 〔 감수 기관·감수자 확인 후 표기 〕</p>
+<p class="verify">리포트 안내 · 50인 명단과 선정 기준은 이 페이지에 공개했습니다.</p>
 </div></section>
 <section class="section contact" id="contact"><div class="wrap contact-box"><div><div class="eyebrow rule">Join the series</div><h2>함께 기억할 분을 알려 주세요</h2><p>교회와 지역에서 전해 오는 낮은 곳의 이야기,<br>남아 있는 사진과 기록을 기다립니다.</p></div><div class="contact-actions"><a class="btn btn-primary" href="mailto:inusel@naver.com?subject=%5B%EB%82%AE%EC%9D%80%20%EA%B3%B3%EC%9C%BC%EB%A1%9C%20%EA%B0%84%2050%EC%9D%B8%5D%20%EC%9D%B8%EB%AC%BC%20%EC%B6%94%EC%B2%9C">인물 추천하기 <span>↗</span></a><a class="btn btn-ghost" href="lowly-50-report.pdf" download>전체 리포트 PDF 내려받기 <span>&darr;</span></a><a class="text-link" href="./#archive">더웨이 홈으로 돌아가기</a></div></div></section>
 </main>
