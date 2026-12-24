@@ -233,6 +233,9 @@ body{font-size:16.5px}
 body{letter-spacing:-.01em}
 h1,h2,h3{font-weight:700!important;letter-spacing:-.035em!important}
 .eyebrow{letter-spacing:.12em}
+.brand-logo{display:block;height:46px;width:auto}
+.footer .brand-logo{height:52px}
+@media (max-width:760px){.brand-logo{height:38px}.footer .brand-logo{height:44px}}
 </style>
 <script type="application/ld+json">
 {
@@ -252,11 +255,14 @@ h1,h2,h3{font-weight:700!important;letter-spacing:-.035em!important}
   "offers":{"@type":"Offer","price":"16800","priceCurrency":"KRW","availability":"https://schema.org/InStock","url":"https://product.kyobobook.co.kr/detail/S000220339374"}
 }
 </script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 </head>
 <body>
 <a class="skip" href="#main">본문으로 바로가기</a>
 <header class="header"><div class="wrap header-inner">
-<a class="brand" href="index.html" aria-label="도서출판 더웨이 홈"><span class="brand-mark" aria-hidden="true">길</span><span class="brand-name">도서출판 더웨이<small>THE WAY PUBLISHING</small></span></a>
+<a class="brand" href="index.html" aria-label="도서출판 더웨이 홈"><img class="brand-logo" src="/logo-theway.png" width="501" height="162" alt="도서출판 더웨이 THE WAY">
 <nav class="nav" aria-label="Main"><a href="index.html">홈</a><a href="#about">책 소개</a><a href="#parts">43편의 구성</a><a href="#series">주간 연재</a><a href="#buy">서점 구매</a><a class="contact-link" href="#order">단체 주문 ↗</a></nav>
 <div class="header-tools"><button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="메뉴 열기">☰</button></div>
 <nav class="mobile-nav" id="mobile-menu" aria-label="Mobile"><a href="index.html">홈</a><a href="#about">책 소개</a><a href="#parts">43편의 구성</a><a href="#series">주간 연재</a><a href="#buy">서점 구매</a><a href="#order">단체 주문</a></nav>
@@ -593,7 +599,7 @@ h1,h2,h3{font-weight:700!important;letter-spacing:-.035em!important}
 </div></section>
 
 </main>
-<footer class="footer"><div class="wrap"><div class="footer-grid"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">길</span><span class="brand-name">도서출판 더웨이<small>THE WAY PUBLISHING</small></span></a><div class="footer-info">대표 박상경 &nbsp; | &nbsp; 서울시 강남구 논현로 213<br>전화 <a href="tel:01053542894">010-5354-2894</a> &nbsp; | &nbsp; 이메일 <a href="mailto:inusel@naver.com">inusel@naver.com</a></div></div><div class="footer-bottom">© THE WAY PUBLISHING. ALL RIGHTS RESERVED.</div></div></footer>
+<footer class="footer"><div class="wrap"><div class="footer-grid"><a class="brand" href="index.html"><img class="brand-logo" src="/logo-theway-white.png" width="501" height="162" alt="도서출판 더웨이 THE WAY"><div class="footer-info">대표 박상경 &nbsp; | &nbsp; 서울시 강남구 논현로 213<br>전화 <a href="tel:01053542894">010-5354-2894</a> &nbsp; | &nbsp; 이메일 <a href="mailto:inusel@naver.com">inusel@naver.com</a></div></div><div class="footer-bottom">© THE WAY PUBLISHING. ALL RIGHTS RESERVED.</div></div></footer>
 <script>const btn=document.querySelector('.menu-btn'),mobile=document.querySelector('#mobile-menu');if(btn&&mobile){btn.addEventListener('click',()=>{const o=btn.getAttribute('aria-expanded')==='true';btn.setAttribute('aria-expanded',String(!o));btn.setAttribute('aria-label',o?'메뉴 열기':'메뉴 닫기');mobile.classList.toggle('open',!o)});mobile.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mobile.classList.remove('open');btn.setAttribute('aria-expanded','false')}))}</script>
 </body>
 </html>
