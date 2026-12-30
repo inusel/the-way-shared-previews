@@ -1,0 +1,101 @@
+{
+ "updated": "2026-12-30T12:19:15.991Z",
+ "note": "이덕주 《너, 나 알아?》 쇼츠. ch = 책 목차 번호(43편 기준). publishAt 이 지나야 홈페이지에 보인다.",
+ "shorts": [
+  {
+   "ch": 18,
+   "title": "경찰차를 타고 깨달은 은혜",
+   "videoId": "Ynu27S-qtIY",
+   "publishAt": "2026-06-28T12:00:00+09:00",
+   "series": "v1"
+  },
+  {
+   "ch": 24,
+   "title": "칭호 하나 바뀌었는데",
+   "videoId": "d1xG_ipveOE",
+   "publishAt": "2026-07-05T12:00:00+09:00",
+   "series": "v1"
+  },
+  {
+   "ch": 22,
+   "title": "재활용 포장지",
+   "videoId": "z2_lczFzcp4",
+   "publishAt": "2026-07-12T12:00:00+09:00",
+   "series": "v1"
+  },
+  {
+   "ch": 36,
+   "title": "죽으러 온 사람들",
+   "videoId": "ltqyut8YH-0",
+   "publishAt": "2026-07-19T12:00:00+09:00",
+   "series": "v1"
+  },
+  {
+   "ch": 16,
+   "title": "검은 비닐봉지의 춤 공연",
+   "videoId": "Zpv8CHSA1y4",
+   "publishAt": "2026-07-26T12:00:00+09:00",
+   "series": "v1"
+  },
+  {
+   "ch": 17,
+   "title": "핸드폰 없이 살기",
+   "videoId": "MfV3vZ9TFyQ",
+   "publishAt": "2026-08-02T12:00:00+09:00",
+   "series": "v1"
+  },
+  {
+   "ch": 17,
+   "title": "핸드폰 없이 살기 · 하나님 찾기",
+   "videoId": "CtdtHuRsJSI",
+   "publishAt": "2026-08-02T11:00:00+09:00",
+   "series": "v1"
+  },
+  {
+   "ch": 31,
+   "title": "무익한 종일 뿐",
+   "videoId": "Z_5gVb-CVsA",
+   "publishAt": "2026-08-09T12:00:00+09:00",
+   "series": "v1"
+  },
+  {
+   "ch": 35,
+   "title": "무인도에서 얻은 지팡이",
+   "videoId": "vvdkTsTJxj4",
+   "publishAt": "2026-08-16T12:00:00+09:00",
+   "series": "v1"
+  },
+  {
+   "ch": 1,
+   "title": "너, 나 알아?",
+   "videoId": "FPPw_N7I-TM",
+   "publishAt": "2027-01-03T07:00:00+09:00",
+   "series": "v2",
+   "n": 1
+  },
+  {
+   "ch": 2,
+   "title": "성경을 쓰다",
+   "videoId": "453gnDQFKIs",
+   "publishAt": "2027-01-07T07:00:00+09:00",
+   "series": "v2",
+   "n": 2
+  },
+  {
+   "ch": 3,
+   "title": "너, 나 사랑해?",
+   "videoId": "jgK7ZaP5Wq8",
+   "publishAt": "2027-01-10T07:00:00+09:00",
+   "series": "v2",
+   "n": 3
+  },
+  {
+   "ch": 4,
+   "title": "오후 삶의 행복",
+   "videoId": "HGwrh5cs_lo",
+   "publishAt": "2027-01-14T07:00:00+09:00",
+   "series": "v2",
+   "n": 4
+  }
+ ]
+}
